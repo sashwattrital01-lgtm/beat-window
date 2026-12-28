@@ -182,7 +182,7 @@ uv run --locked python -m engine.build --epochs 14 --threads 4
 uv run --locked pytest -q
 uv run --locked ruff check .
 uv run --locked ruff format --check .
-uv run --locked python ../work/studies-1228/audit.py --core
+uv run --locked python verify_analysis.py --core
 ```
 
 To rebuild offline using an existing verified cache in `data/raw/mitdb/`:
