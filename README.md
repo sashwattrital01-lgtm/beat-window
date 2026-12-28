@@ -53,11 +53,9 @@ A one-dimensional convolutional network uses 256-sample windows anchored to exis
 
 [Methods and provenance](docs/methods.md) describe the inputs, split, model assumptions, validation and limitations. To rebuild the evidence, read the source requirements first and then run `uv run --locked python -m engine.build`. A refresh may require network access and can change the reported results. Keep source licenses and attribution with any derivatives.
 
+### What to try
+
 Compare class waveforms around the annotated beat and review how many abnormal beats the classifier misses.
-
-Across the unseen recordings, abnormal sensitivity was 58.86% and precision was 54.14%. Ventricular recall reached 89.41%, but the network missed most supraventricular examples and all fusion beats in the default evaluation.
-
-A one-dimensional convolutional network uses 256-sample windows anchored to existing annotations. Records from the same person stay together. This tests classification on known beat locations. See the [PhysioNet MIT-BIH reference](https://physionet.org/content/mitdb/1.0.0/) for provenance.
 
 ## How the pieces connect
 
